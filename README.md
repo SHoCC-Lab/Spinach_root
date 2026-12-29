@@ -17,4 +17,8 @@ Source code and high-resolution figures for **[Image-Based Spinach Root Length M
 ## Large Files (Images / Datasets)
 
 Files over 25 MB are hosted separately:
-- GitHub Releases: []
+- GitHub Releases: [https://github.com/SHoCC-Lab/Spinach_root/releases/tag/Weight_file
+
+https://github.com/SHoCC-Lab/Spinach_root/releases/tag/Training_set
+
+https://github.com/SHoCC-Lab/Spinach_root/releases/tag/Test_set]
