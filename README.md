@@ -11,6 +11,10 @@ Source code and high-resolution figures for **[Image-Based Spinach Root Length M
 ├──Image_download.py
 ├──Image_process.py
 ├──Model_learning.py
-├──Result_download.py
-└── figures/            # 소용량 대표 이미지 (대용량은 Releases / 외부 링크 안내)
+└──Result_download.py 
 ```
+
+## Large Files (Images / Datasets)
+
+Files over 25 MB are hosted separately:
+- GitHub Releases: []
